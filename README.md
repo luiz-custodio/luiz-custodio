@@ -2,7 +2,7 @@
 
 # Luiz Custodio
 
-**Power BI · Integração de APIs · Automação de dados em Python**
+**Power BI · Automação de Excel · Integração de APIs · Python**
 
 Transformo rotinas manuais de dados em processos que rodam sozinhos e terminam em um painel confiável.
 
@@ -33,6 +33,21 @@ Tarifas de cada distribuidora comparadas com o reajuste anterior, com histórico
 </table>
 
 Os dois têm tema claro e escuro no mesmo relatório, trocado por um botão.
+
+## Automação de Excel
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/luiz-custodio/macro-excel-para-python"><img src="https://raw.githubusercontent.com/luiz-custodio/macro-excel-para-python/main/docs/capa.png" alt="Macro de Excel refeita em Python"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/luiz-custodio/macro-excel-para-python">Macro de Excel refeita em Python</a></b><br><br>
+Uma macro gerava um extrato por vendedor com o Excel aberto. O programa grava os mesmos arquivos, com a mesma formatação e o mesmo gráfico, sem abrir o Excel: 0,8 s contra 10,3 s na mesma máquina.<br><br>
+O resultado é conferido com o próprio Excel: 14.872 células comparadas, nenhuma divergência.
+</td>
+</tr>
+</table>
 
 ## Integração de APIs
 
@@ -79,4 +94,4 @@ Lê uma pasta de notas fiscais e gera a planilha com notas, itens e resumo, apon
 
 ---
 
-<sub><b>English.</b> I build Power BI dashboards, integrate REST and SOAP APIs, and automate the manual data work in between: downloading files from web portals, extracting data from PDFs and XML invoices, and consolidating spreadsheets. The repositories above include two Power BI reports, a Python client for a certificate-authenticated SOAP platform, and three automation tools, all with automated tests or synthetic sample data.</sub>
+<sub><b>English.</b> I build Power BI dashboards, integrate REST and SOAP APIs, and automate the manual data work in between: downloading files from web portals, extracting data from PDFs and XML invoices, and consolidating spreadsheets. The repositories above include two Power BI reports, an Excel macro rewritten in Python and checked cell by cell against Excel, a Python client for a certificate-authenticated SOAP platform, and three automation tools, all with automated tests or synthetic sample data.</sub>
